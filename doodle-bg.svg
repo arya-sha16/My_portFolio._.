@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" opacity="0.85">
+  <!-- Mechanical Cog 1 -->
+  <g transform="translate(60, 60)" stroke="#1a202c" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="40" cy="40" r="18"/>
+    <circle cx="40" cy="40" r="8"/>
+    <path d="M40,16 L40,10 M40,64 L40,70 M16,40 L10,40 M64,40 L70,40 M23,23 L18,18 M57,57 L62,62 M23,57 L18,62 M57,23 L62,18"/>
+    <path d="M36,10 L44,10 M36,70 L44,70 M10,36 L10,44 M70,36 L70,44 M18,22 L22,18 M58,62 L62,58 M18,58 L22,62 M58,18 L62,22"/>
+  </g>
+
+  <!-- Mechanical Cog 2 (Meshed) -->
+  <g transform="translate(130, 95)" stroke="#1a202c" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="25" cy="25" r="12"/>
+    <circle cx="25" cy="25" r="5"/>
+    <path d="M25,8 L25,4 M25,42 L25,46 M8,25 L4,25 M42,25 L46,25 M13,13 L10,10 M37,37 L40,40 M13,37 L10,40 M37,13 L40,10"/>
+  </g>
+
+  <!-- Drafting Ruler with tick marks -->
+  <g transform="translate(340, 45) rotate(15)" stroke="#1a202c" stroke-width="1.5" fill="none" stroke-linecap="round">
+    <rect x="0" y="0" width="170" height="24" rx="2"/>
+    <!-- millimeter / cm tick lines -->
+    <line x1="15" y1="0" x2="15" y2="12"/>
+    <line x1="25" y1="0" x2="25" y2="7"/>
+    <line x1="35" y1="0" x2="35" y2="7"/>
+    <line x1="45" y1="0" x2="45" y2="12"/>
+    <line x1="55" y1="0" x2="55" y2="7"/>
+    <line x1="65" y1="0" x2="65" y2="7"/>
+    <line x1="75" y1="0" x2="75" y2="12"/>
+    <line x1="85" y1="0" x2="85" y2="7"/>
+    <line x1="95" y1="0" x2="95" y2="7"/>
+    <line x1="105" y1="0" x2="105" y2="12"/>
+    <line x1="115" y1="0" x2="115" y2="7"/>
+    <line x1="125" y1="0" x2="125" y2="7"/>
+    <line x1="135" y1="0" x2="135" y2="12"/>
+    <line x1="145" y1="0" x2="145" y2="7"/>
+    <line x1="155" y1="0" x2="155" y2="12"/>
+  </g>
+
+  <!-- Microchip / IC Processor with Trace Buses -->
+  <g transform="translate(420, 200)" stroke="#1a202c" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="25" y="25" width="55" height="55" rx="4"/>
+    <circle cx="34" cy="34" r="3"/>
+    <!-- core die label -->
+    <path d="M42,42 L63,42 L63,63 L42,63 Z" stroke-dasharray="2,2"/>
+    <!-- pins left -->
+    <line x1="10" y1="36" x2="25" y2="36"/><line x1="10" y1="46" x2="25" y2="46"/><line x1="10" y1="56" x2="25" y2="56"/><line x1="10" y1="66" x2="25" y2="66"/>
+    <!-- pins right -->
+    <line x1="80" y1="36" x2="95" y2="36"/><line x1="80" y1="46" x2="95" y2="46"/><line x1="80" y1="56" x2="95" y2="56"/><line x1="80" y1="66" x2="95" y2="66"/>
+    <!-- pins top -->
+    <line x1="36" y1="10" x2="36" y2="25"/><line x1="46" y1="10" x2="46" y2="25"/><line x1="56" y1="10" x2="56" y2="25"/><line x1="66" y1="10" x2="66" y2="25"/>
+    <!-- pins bottom -->
+    <line x1="36" y1="80" x2="36" y2="95"/><line x1="46" y1="80" x2="46" y2="95"/><line x1="56" y1="80" x2="56" y2="95"/><line x1="66" y1="80" x2="66" y2="95"/>
+    <!-- PCB trace circuit lines -->
+    <path d="M95,46 L115,46 L125,35 L140,35"/>
+    <circle cx="140" cy="35" r="2" fill="#1a202c"/>
+    <path d="M95,66 L110,66 L120,78 L135,78"/>
+    <circle cx="135" cy="78" r="2" fill="#1a202c"/>
+    <path d="M46,10 L46,-5 L35,-15"/>
+    <circle cx="35" cy="-15" r="2" fill="#1a202c"/>
+  </g>
+
+  <!-- Architectural Suspension & Truss Bridge Sketch -->
+  <g transform="translate(30, 240)" stroke="#1a202c" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Bridge deck -->
+    <line x1="0" y1="70" x2="260" y2="70"/>
+    <line x1="0" y1="74" x2="260" y2="74" stroke-width="1"/>
+    <!-- Towers / Pylons -->
+    <path d="M45,70 L52,10 L58,10 L65,70"/>
+    <line x1="48" y1="35" x2="62" y2="35"/>
+    <path d="M185,70 L192,10 L198,10 L205,70"/>
+    <line x1="188" y1="35" x2="202" y2="35"/>
+    <!-- Main Suspension Cables -->
+    <path d="M0,40 Q25,65 55,10 Q125,65 195,10 Q225,65 260,40"/>
+    <!-- Vertical Hanger Cables -->
+    <line x1="80" y1="46" x2="80" y2="70" stroke-width="1"/>
+    <line x1="100" y1="58" x2="100" y2="70" stroke-width="1"/>
+    <line x1="125" y1="62" x2="125" y2="70" stroke-width="1"/>
+    <line x1="150" y1="58" x2="150" y2="70" stroke-width="1"/>
+    <line x1="170" y1="46" x2="170" y2="70" stroke-width="1"/>
+    <!-- Truss substructure under deck -->
+    <path d="M0,74 L15,88 L30,74 L45,88 L60,74 L75,88 L90,74 L105,88 L120,74 L135,88 L150,74 L165,88 L180,74 L195,88 L210,74 L225,88 L240,74 L255,88" stroke-width="1"/>
+    <line x1="0" y1="88" x2="260" y2="88" stroke-width="1"/>
+    <!-- Water ripples -->
+    <path d="M20,96 C40,94 50,98 70,96" stroke-dasharray="4,4"/>
+    <path d="M140,96 C160,94 170,98 190,96" stroke-dasharray="4,4"/>
+  </g>
+
+  <!-- Drafting Compass / Divider Tool -->
+  <g transform="translate(320, 370) rotate(-20)" stroke="#1a202c" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Top hinge knob -->
+    <circle cx="40" cy="15" r="5"/>
+    <line x1="40" y1="5" x2="40" y2="10"/>
+    <!-- Left and right legs -->
+    <path d="M37,18 L15,85 L12,95"/>
+    <path d="M43,18 L65,85 L68,95"/>
+    <!-- Adjuster screw bar -->
+    <line x1="26" y1="48" x2="54" y2="48"/>
+    <circle cx="40" cy="48" r="3" fill="#1a202c"/>
+    <!-- Arc being drawn -->
+    <path d="M0,110 A60,60 0 0,1 80,110" stroke-dasharray="3,3"/>
+  </g>
+
+  <!-- Neural Network Nodes & Vector Tensor Mathematical Sketch -->
+  <g transform="translate(60, 420)" stroke="#1a202c" stroke-width="1.4" fill="none" stroke-linecap="round">
+    <!-- Layer 1 -->
+    <circle cx="20" cy="30" r="6"/><circle cx="20" cy="65" r="6"/><circle cx="20" cy="100" r="6"/>
+    <!-- Layer 2 -->
+    <circle cx="80" cy="15" r="6"/><circle cx="80" cy="50" r="6"/><circle cx="80" cy="85" r="6"/><circle cx="80" cy="120" r="6"/>
+    <!-- Layer 3 -->
+    <circle cx="140" cy="45" r="6"/><circle cx="140" cy="85" r="6"/>
+    <!-- Connections -->
+    <line x1="26" y1="30" x2="74" y2="15"/><line x1="26" y1="30" x2="74" y2="50"/><line x1="26" y1="30" x2="74" y2="85"/>
+    <line x1="26" y1="65" x2="74" y2="15"/><line x1="26" y1="65" x2="74" y2="50"/><line x1="26" y1="65" x2="74" y2="85"/><line x1="26" y1="65" x2="74" y2="120"/>
+    <line x1="26" y1="100" x2="74" y2="50"/><line x1="26" y1="100" x2="74" y2="85"/><line x1="26" y1="100" x2="74" y2="120"/>
+    <line x1="86" y1="15" x2="134" y2="45"/><line x1="86" y1="50" x2="134" y2="45"/><line x1="86" y1="85" x2="134" y2="45"/>
+    <line x1="86" y1="50" x2="134" y2="85"/><line x1="86" y1="85" x2="134" y2="85"/><line x1="86" y1="120" x2="134" y2="85"/>
+  </g>
+
+  <!-- Academic Whiteboard Math & AI Formulas -->
+  <g transform="translate(450, 480)" fill="#1a202c" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="12" font-weight="600" opacity="0.85">
+    <text x="0" y="0">∇L_θ = E[∇log p]</text>
+    <text x="0" y="22">f(x) = σ(W^T x + b)</text>
+    <text x="0" y="44">∫∫ Ω (x·y) dxdy</text>
+    <text x="0" y="66">λ = (A^T A)^-1 A^T y</text>
+  </g>
+
+  <!-- Academic Coordinate Axes & Vector Arrow -->
+  <g transform="translate(230, 460)" stroke="#1a202c" stroke-width="1.5" fill="none" stroke-linecap="round">
+    <line x1="20" y1="80" x2="110" y2="80"/>
+    <path d="M106,77 L111,80 L106,83"/>
+    <line x1="20" y1="80" x2="20" y2="10"/>
+    <path d="M17,14 L20,9 L23,14"/>
+    <line x1="20" y1="80" x2="85" y2="25" stroke-width="2"/>
+    <path d="M78,25 L86,24 L84,32" fill="#1a202c"/>
+    <path d="M45,80 A25,25 0 0,0 40,63" stroke-dasharray="2,2"/>
+    <text x="48" y="70" font-family="'JetBrains Mono', monospace" font-size="11" fill="#1a202c" stroke="none">θ</text>
+  </g>
+</svg>
